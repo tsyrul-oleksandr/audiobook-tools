@@ -9,7 +9,7 @@ const optionDefinitions = [
   { name: 'target', type: String }
 ]
 
-const validateChapterContentCustomAction = (contentText: string) => {
+const chapterContentCustomAction = (contentText: string) => {
     return contentText;
 }
 
